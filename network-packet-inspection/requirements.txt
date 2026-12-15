@@ -1,7 +1,0 @@
-scapy
-PySide6
-numpy
-pandas
-joblib
-scikit-learn
-tensorflow
